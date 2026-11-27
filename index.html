@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Free online video tools to compress and convert your own videos, and get YouTube thumbnails.">
+  <title>VideoX Tools — Simple Video Utilities</title>
+  <link rel="stylesheet" href="/styles.css">
+  <!-- After AdSense approval, replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID
+       and add the official AdSense script provided in your AdSense account. -->
+</head>
+<body>
+<header class="top"><a class="brand" href="#"><span class="brand-icon">▶</span> VideoX <b>Tools</b></a><nav><a href="#tools">Tools</a><a href="#how">How it works</a><a href="#about">About</a></nav></header>
+<main>
+  <section class="hero">
+    <div class="pill">FAST • SIMPLE • BROWSER FRIENDLY</div>
+    <h1>Your everyday <span>video tools.</span></h1>
+    <p>Compress and convert videos you own, or get a YouTube video's thumbnail in seconds.</p>
+    <a class="primary" href="#tools">Explore tools <span>↓</span></a>
+  </section>
+
+  <div class="ad-slot" aria-label="Advertisement"><small>ADVERTISEMENT</small><div>Ad space — connect Google AdSense after your site is approved.</div></div>
+
+  <section id="tools" class="section">
+    <div class="section-heading"><div><div class="eyebrow">TOOLS</div><h2>What do you need today?</h2></div><p>Your files are processed on the server and temporary files are deleted after processing.</p></div>
+    <div class="grid">
+      <article class="card">
+        <div class="icon">⇩</div><h3>Video Compressor</h3><p>Reduce the size of a video you own while keeping good quality.</p>
+        <form id="compressForm" class="tool-form">
+          <label class="file-label">Choose video<input type="file" name="video" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo" required></label>
+          <label>Compression level<select name="quality"><option value="high">High quality (larger file)</option><option value="balanced" selected>Balanced</option><option value="small">Smaller file</option></select></label>
+          <button class="primary full">Compress video</button>
+        </form><div class="status" id="compressStatus" role="status"></div>
+      </article>
+      <article class="card">
+        <div class="icon">⇄</div><h3>Video Converter</h3><p>Convert your own video to MP4, WEBM, MOV or extract MP3 audio.</p>
+        <form id="convertForm" class="tool-form">
+          <label class="file-label">Choose video<input type="file" name="video" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo" required></label>
+          <label>Convert to<select name="format"><option value="mp4">MP4</option><option value="webm">WEBM</option><option value="mov">MOV</option><option value="mp3">MP3 audio</option></select></label>
+          <button class="primary full">Convert video</button>
+        </form><div class="status" id="convertStatus" role="status"></div>
+      </article>
+      <article class="card">
+        <div class="icon">▧</div><h3>YouTube Thumbnail</h3><p>Preview and save a video's public thumbnail image. This does not download the video.</p>
+        <form id="thumbForm" class="tool-form">
+          <label>YouTube video link<input type="url" name="url" placeholder="https://www.youtube.com/watch?v=..." required></label>
+          <button class="primary full">Get thumbnail</button>
+        </form>
+        <div id="thumbResult" class="thumb-result" hidden><img id="thumbImage" alt="YouTube video thumbnail"><a id="thumbDownload" class="secondary" target="_blank" rel="noopener">Open / save image</a></div>
+        <div class="status" id="thumbStatus" role="status"></div>
+      </article>
+    </div>
+  </section>
+  <div class="ad-slot lower-ad"><small>ADVERTISEMENT</small><div>Ad space — place a responsive AdSense unit here after approval.</div></div>
+  <section id="how" class="info"><div class="eyebrow">HOW IT WORKS</div><h2>Three simple steps</h2><div class="steps"><div><b>01</b><h3>Choose a tool</h3><p>Select compress, convert or thumbnail.</p></div><div><b>02</b><h3>Add your file or link</h3><p>Upload a video you own, or paste a public YouTube URL for its thumbnail.</p></div><div><b>03</b><h3>Get your result</h3><p>Download your processed file or open the thumbnail image.</p></div></div></section>
+  <section id="about" class="about"><h2>Simple tools, with privacy in mind.</h2><p>VideoX Tools is designed for legitimate personal video tasks. Only upload content you own or have permission to process. Do not use this service to copy copyrighted videos without permission.</p><p class="notice">Temporary uploads are stored on the server while processing. For a public launch, use a host with enough storage and processing capacity, enable HTTPS, and configure automatic cleanup and usage limits.</p></section>
+</main>
+<footer><span>© <span id="year"></span> VideoX Tools</span><span><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="mailto:hello@example.com">Contact</a></span></footer>
+<script src="/app.js"></script>
+</body></html>
